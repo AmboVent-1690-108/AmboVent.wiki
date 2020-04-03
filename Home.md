@@ -8,7 +8,7 @@ FAQ:
 
 **Online Technical support**: https://chat.whatsapp.com/Gqy2Ofuz8FyAxSYMHxR8MT
 
-**Order a device**: Currently we are focusing on producing 50 machines in order to send them all around the world to allow: clinical and technical tests by local teams, local regulation evaluations and technical reverse engineering efforts. As we want to protect the team from missuse or irresponsible use of the device we will issue an End-Use-End-User document  
+**Order a device**: Currently we are focusing on producing 20 machines in order to send them several world wide teams to allow: clinical and technical tests by local teams, local regulation evaluations and technical reverse engineering efforts. As we want to protect the team from missuse or irresponsible use of the device we will issue an End-Use-End-User document  
 
 **Tests and Regulations**: This product hasn't undergone clinical trials yet. It has been tested in laboratory conditions only. This product has not been cleared for clinical use yet in the state of Israel or elsewhere. Further testing is required to validate the effectiveness and safety of the product. 
 
